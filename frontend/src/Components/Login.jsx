@@ -11,7 +11,6 @@ function Login({ setIsLoggedIn, setUserRole }) {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const navigate = useNavigate();
-<<<<<<< HEAD
   // ✅ Keep user logged in if token exists
   useEffect(() => {
     const token = localStorage.getItem("token");
@@ -23,8 +22,6 @@ function Login({ setIsLoggedIn, setUserRole }) {
       navigate(storedRole === "admin" ? "/admin" : "/employee", { replace: true });
     }
   }, [navigate, setIsLoggedIn, setUserRole]);
-=======
->>>>>>> eabd1ae4a6214fef38d2ac5fd97357959bfdcba9
 
   // ✅ List of users
   const users = [
